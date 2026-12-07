@@ -90,5 +90,5 @@ jobs:
             cd ${{ secrets.SSH_PATH_BACKEND }}
             export NVM_DIR=~/.nvm
             source ~/.nvm/nvm.sh
-            npm i
+            npm i --legacy-peer-deps
             pm2 reload mhz
