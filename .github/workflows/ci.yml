@@ -61,6 +61,7 @@ jobs:
           password: ${{ secrets.SSH_PASSWORD }}
           source: apps/admin/dist
           target: ${{ secrets.SSH_PATH }}
+          timeout: 120s
       - name: Deploy Site
         uses: appleboy/scp-action@v1
         with:
@@ -69,6 +70,7 @@ jobs:
           password: ${{ secrets.SSH_PASSWORD }}
           source: apps/site/dist
           target: ${{ secrets.SSH_PATH }}
+          timeout: 120s
       - name: Deploy Backend
         uses: appleboy/scp-action@v1
         with:
@@ -77,6 +79,7 @@ jobs:
           password: ${{ secrets.SSH_PASSWORD }}
           source: "apps/back/build,apps/back/package.json,apps/back/.env,apps/back/public,apps/back/dump"
           target: ${{ secrets.SSH_PATH }}
+          timeout: 120s
       - name: Install Backend deps and Reload PM2
         uses: appleboy/ssh-action@v1
         with:
