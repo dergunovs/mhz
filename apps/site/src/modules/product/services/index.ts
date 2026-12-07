@@ -1,3 +1,4 @@
+/* eslint-disable unicorn/prefer-options-parameter */
 import { Ref, ComputedRef } from 'vue';
 
 import { useQuery, IPageQuery } from 'mhz-helpers';
