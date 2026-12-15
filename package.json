@@ -20,21 +20,21 @@
     "dump": "mongodump --db=mhz --excludeCollection=managers --excludeCollection=customers --excludeCollection=orders --excludeCollection=configurations --out=apps/back/dump"
   },
   "dependencies": {
-    "@changesets/cli": "3.1.0"
+    "@changesets/cli": "3.2.0"
   },
   "devDependencies": {
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "turbo": "2.11.14",
     "esbuild": "0.28.2"
   },
-  "packageManager": "npm@11.20.0",
+  "packageManager": "npm@11.21.3",
   "workspaces": [
     "apps/*",
     "packages/*"
   ],
   "engines": {
-    "npm": ">=11.20.0",
-    "node": ">=26.12.1"
+    "npm": ">=11.21.3",
+    "node": ">=26.15.0"
   },
   "keywords": [
     "monorepo",

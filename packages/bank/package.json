@@ -22,14 +22,14 @@
     "ts": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
-    "prettier": "3.10.2",
+    "@types/node": "26.6.12",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "vite": "8.4.1",
+    "vite": "8.4.3",
     "vite-plugin-dts": "5.1.2"
   },
   "engines": {
-    "npm": ">=11.20.0",
-    "node": ">=26.12.1"
+    "npm": ">=11.21.3",
+    "node": ">=26.15.0"
   }
 }

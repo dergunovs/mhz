@@ -91,7 +91,7 @@ describe('ProductForm', async () => {
 
   it('shows product content in fields if props is passed', async () => {
     expect(wrapper.findComponent(productFormTitle).attributes('modelvalue')).toEqual(PRODUCT.title);
-    expect(wrapper.findComponent(productFormPrice).attributes('modelvalue')).toEqual(PRODUCT.price.toString());
+    expect(wrapper.findComponent(productFormPrice).attributes('modelvalue')).toEqual(String(PRODUCT.price));
 
     expect(wrapper.findComponent<DefineComponent>(productFormManufacturer).vm.$attrs.modelValue).toEqual(
       PRODUCT.manufacturer
