@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "prettier": "3.10.3",
-    "turbo": "2.11.14",
+    "turbo": "2.11.17",
     "esbuild": "0.28.2"
   },
   "packageManager": "npm@11.21.3",
